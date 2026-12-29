@@ -1,0 +1,301 @@
+Machine_ID,Machine_Name,Machine_Type,Temperature,Vibration,Operating_Hours,Load_Percentage,Pressure,Maintenance_History,Last_Maintenance_Date,Failure_Status
+MP-001,Precision CNC Mill #01 (Bay 1),CNC Mill,65.5,4.49,4736,69.9,6.31,2,2026-09-13,0
+MP-002,Turret Lathe #01 (Bay 1),Lathe,49.3,1.58,4287,55.9,5.67,0,2026-12-08,0
+MP-003,200T Hydraulic Press #01 (Bay 1),Hydraulic Press,87.1,7.25,5994,92.7,208.81,2,2026-06-30,1
+MP-004,Rotary Screw Compressor #01 (Bay 1),Air Compressor,98.5,6.43,7409,93.0,5.77,4,2026-07-09,1
+MP-005,Radial Drill Press #01 (Bay 1),Industrial Drill,58.0,4.08,2948,64.6,6.27,2,2026-09-23,1
+MP-006,Assembly Conveyor Drive #01 (Bay 1),Conveyor Motor,68.7,6.19,8722,96.8,0.96,4,2026-07-12,1
+MP-007,5-Axis CNC Mill #02 (Bay 2),CNC Mill,75.0,5.35,5618,90.0,4.46,5,2026-08-05,1
+MP-008,CNC Turning Lathe #02 (Bay 2),Lathe,57.2,2.2,634,56.3,6.5,0,2026-12-08,0
+MP-009,Servo Hydraulic Press #02 (Bay 2),Hydraulic Press,97.3,7.26,5571,99.5,229.69,4,2026-07-27,1
+MP-010,Twin-Stage Compressor #02 (Bay 2),Air Compressor,78.5,3.99,5077,73.9,9.74,1,2026-11-07,0
+MP-011,Multi-Spindle Drill #02 (Bay 2),Industrial Drill,61.7,3.34,6142,73.8,4.05,2,2026-08-30,1
+MP-012,Belt Feeder Motor #02 (Bay 2),Conveyor Motor,82.2,7.61,8722,99.5,4.72,5,2026-07-11,1
+MP-013,Vertical CNC Mill #03 (Bay 3),CNC Mill,49.2,2.18,853,60.6,6.16,0,2026-12-08,0
+MP-014,Heavy-Duty Lathe #03 (Bay 3),Lathe,57.1,3.31,5001,68.9,6.19,0,2026-10-14,0
+MP-015,Deep-Draw Press #03 (Bay 3),Hydraulic Press,65.8,2.54,1999,53.1,157.49,1,2026-12-08,0
+MP-016,Booster Compressor #03 (Bay 3),Air Compressor,84.6,5.31,5382,79.0,11.05,3,2026-10-09,1
+MP-017,CNC Column Drill #03 (Bay 3),Industrial Drill,49.6,3.67,4647,59.5,5.03,0,2026-08-17,0
+MP-018,Heavy Roller Drive #03 (Bay 3),Conveyor Motor,49.1,2.3,2748,47.7,3.81,0,2026-12-08,0
+MP-019,High-Speed CNC Mill #04 (Bay 4),CNC Mill,64.3,3.88,2848,74.5,6.42,1,2026-11-28,0
+MP-020,Engine Lathe #04 (Bay 4),Lathe,63.3,3.78,5759,57.8,5.11,3,2026-10-08,1
+MP-021,Stamping Press #04 (Bay 4),Hydraulic Press,55.5,3.7,1124,72.1,196.19,2,2026-11-14,0
+MP-022,Scroll Compressor #04 (Bay 4),Air Compressor,85.0,3.27,5843,74.4,9.9,0,2026-10-23,1
+MP-023,Boring Drill Unit #04 (Bay 4),Industrial Drill,63.2,4.66,5306,82.8,6.69,6,2026-06-19,1
+MP-024,Sorting Line Motor #04 (Bay 4),Conveyor Motor,53.5,3.8,3147,65.1,2.48,2,2026-09-17,0
+MP-025,Precision CNC Mill #05 (Bay 5),CNC Mill,64.1,2.58,773,56.7,5.63,0,2026-11-14,0
+MP-026,Turret Lathe #05 (Bay 5),Lathe,77.6,5.16,7133,86.9,4.04,3,2026-06-02,1
+MP-027,200T Hydraulic Press #05 (Bay 5),Hydraulic Press,61.6,1.37,4349,56.1,205.61,0,2026-10-13,0
+MP-028,Rotary Screw Compressor #05 (Bay 5),Air Compressor,66.9,5.24,3267,78.0,8.08,3,2026-09-05,0
+MP-029,Radial Drill Press #05 (Bay 5),Industrial Drill,52.3,3.22,3086,61.2,4.41,2,2026-08-25,0
+MP-030,Assembly Conveyor Drive #05 (Bay 5),Conveyor Motor,67.5,4.28,7210,78.9,3.26,4,2026-09-20,1
+MP-031,5-Axis CNC Mill #06 (Bay 6),CNC Mill,64.2,3.93,3903,67.1,6.16,2,2026-08-18,0
+MP-032,CNC Turning Lathe #06 (Bay 6),Lathe,65.3,4.6,5960,70.1,4.55,1,2026-09-16,1
+MP-033,Servo Hydraulic Press #06 (Bay 6),Hydraulic Press,65.9,3.82,1226,73.8,154.02,0,2026-11-26,0
+MP-034,Twin-Stage Compressor #06 (Bay 6),Air Compressor,67.2,2.93,5473,69.0,9.11,0,2026-10-30,0
+MP-035,Multi-Spindle Drill #06 (Bay 6),Industrial Drill,62.1,2.96,4460,63.7,3.97,2,2026-11-22,1
+MP-036,Belt Feeder Motor #06 (Bay 6),Conveyor Motor,57.4,4.04,6400,62.3,2.75,1,2026-10-31,0
+MP-037,Vertical CNC Mill #07 (Bay 1),CNC Mill,63.9,3.91,4034,69.9,7.74,0,2026-08-27,0
+MP-038,Heavy-Duty Lathe #07 (Bay 1),Lathe,74.9,5.27,6540,90.0,7.38,3,2026-07-13,1
+MP-039,Deep-Draw Press #07 (Bay 1),Hydraulic Press,74.0,5.22,3899,83.8,156.28,3,2026-08-30,1
+MP-040,Booster Compressor #07 (Bay 1),Air Compressor,71.8,5.0,6136,75.2,10.15,1,2026-10-25,0
+MP-041,CNC Column Drill #07 (Bay 1),Industrial Drill,42.8,2.44,933,57.3,3.27,0,2026-12-08,0
+MP-042,Heavy Roller Drive #07 (Bay 1),Conveyor Motor,44.9,2.63,3481,55.1,2.28,1,2026-11-13,0
+MP-043,High-Speed CNC Mill #08 (Bay 2),CNC Mill,64.5,3.82,1620,71.1,6.71,3,2026-12-08,0
+MP-044,Engine Lathe #08 (Bay 2),Lathe,55.8,2.04,1749,58.6,4.99,0,2026-12-08,0
+MP-045,Stamping Press #08 (Bay 2),Hydraulic Press,65.4,3.71,1900,59.8,151.81,0,2026-12-08,0
+MP-046,Scroll Compressor #08 (Bay 2),Air Compressor,100.2,7.95,6473,94.7,14.06,6,2026-05-04,1
+MP-047,Boring Drill Unit #08 (Bay 2),Industrial Drill,57.8,2.44,1820,73.2,5.6,2,2026-11-18,0
+MP-048,Sorting Line Motor #08 (Bay 2),Conveyor Motor,84.8,8.0,6146,85.7,4.01,5,2026-06-01,1
+MP-049,Precision CNC Mill #09 (Bay 3),CNC Mill,53.0,3.38,4713,61.5,7.05,2,2026-11-11,0
+MP-050,Turret Lathe #09 (Bay 3),Lathe,51.7,1.56,2874,54.4,5.61,0,2026-12-08,0
+MP-051,200T Hydraulic Press #09 (Bay 3),Hydraulic Press,60.4,4.34,3379,68.2,160.88,1,2026-10-18,0
+MP-052,Rotary Screw Compressor #09 (Bay 3),Air Compressor,75.5,4.94,4886,81.4,9.88,3,2026-09-01,1
+MP-053,Radial Drill Press #09 (Bay 3),Industrial Drill,55.7,3.36,1544,48.3,4.94,1,2026-10-06,0
+MP-054,Assembly Conveyor Drive #09 (Bay 3),Conveyor Motor,44.7,1.62,4198,65.9,2.11,1,2026-12-08,0
+MP-055,5-Axis CNC Mill #10 (Bay 4),CNC Mill,59.4,3.07,1794,69.0,5.95,1,2026-11-22,0
+MP-056,CNC Turning Lathe #10 (Bay 4),Lathe,65.7,4.0,4324,70.5,5.9,3,2026-10-26,0
+MP-057,Servo Hydraulic Press #10 (Bay 4),Hydraulic Press,80.2,6.32,6674,86.8,102.74,5,2026-07-22,1
+MP-058,Twin-Stage Compressor #10 (Bay 4),Air Compressor,65.0,2.96,1046,71.9,9.68,1,2026-09-25,0
+MP-059,Multi-Spindle Drill #10 (Bay 4),Industrial Drill,59.3,4.71,4985,62.8,5.21,3,2026-09-15,1
+MP-060,Belt Feeder Motor #10 (Bay 4),Conveyor Motor,46.8,1.0,2518,66.6,2.15,0,2026-12-08,0
+MP-061,Vertical CNC Mill #11 (Bay 5),CNC Mill,68.2,3.23,3358,93.5,6.36,2,2026-10-08,0
+MP-062,Heavy-Duty Lathe #11 (Bay 5),Lathe,65.9,4.72,4446,76.2,7.26,4,2026-07-24,1
+MP-063,Deep-Draw Press #11 (Bay 5),Hydraulic Press,73.8,3.94,5234,69.5,186.97,1,2026-12-08,0
+MP-064,Booster Compressor #11 (Bay 5),Air Compressor,69.7,3.78,3280,70.7,7.71,2,2026-10-17,0
+MP-065,CNC Column Drill #11 (Bay 5),Industrial Drill,54.9,3.13,6142,67.0,5.51,3,2026-09-08,1
+MP-066,Heavy Roller Drive #11 (Bay 5),Conveyor Motor,71.8,5.46,7867,86.9,4.63,5,2026-09-11,1
+MP-067,High-Speed CNC Mill #12 (Bay 6),CNC Mill,83.1,8.07,6738,79.4,9.61,4,2026-07-06,1
+MP-068,Engine Lathe #12 (Bay 6),Lathe,48.1,1.95,1081,45.5,4.92,1,2026-12-08,0
+MP-069,Stamping Press #12 (Bay 6),Hydraulic Press,72.3,3.84,5743,77.7,177.0,0,2026-10-13,0
+MP-070,Scroll Compressor #12 (Bay 6),Air Compressor,87.9,5.08,3717,78.6,10.85,3,2026-08-09,0
+MP-071,Boring Drill Unit #12 (Bay 6),Industrial Drill,49.7,2.04,1597,65.9,4.23,3,2026-10-24,0
+MP-072,Sorting Line Motor #12 (Bay 6),Conveyor Motor,67.5,1.95,1221,66.9,2.56,0,2026-12-08,0
+MP-073,Precision CNC Mill #13 (Bay 1),CNC Mill,62.1,4.19,3248,72.2,7.08,1,2026-08-25,0
+MP-074,Turret Lathe #13 (Bay 1),Lathe,63.3,4.02,4448,65.3,5.82,0,2026-10-21,0
+MP-075,200T Hydraulic Press #13 (Bay 1),Hydraulic Press,63.3,3.37,1610,69.5,200.64,2,2026-11-01,0
+MP-076,Rotary Screw Compressor #13 (Bay 1),Air Compressor,96.8,6.27,6684,88.3,12.57,3,2026-09-01,1
+MP-077,Radial Drill Press #13 (Bay 1),Industrial Drill,52.4,2.76,2310,53.5,4.54,0,2026-09-27,0
+MP-078,Assembly Conveyor Drive #13 (Bay 1),Conveyor Motor,56.9,4.58,5126,74.9,2.22,2,2026-08-27,0
+MP-079,5-Axis CNC Mill #14 (Bay 2),CNC Mill,66.3,3.41,3269,72.5,6.37,1,2026-08-12,1
+MP-080,CNC Turning Lathe #14 (Bay 2),Lathe,76.9,4.8,7133,99.5,8.0,4,2026-07-28,1
+MP-081,Servo Hydraulic Press #14 (Bay 2),Hydraulic Press,82.1,4.18,6186,83.4,155.7,2,2026-08-22,1
+MP-082,Twin-Stage Compressor #14 (Bay 2),Air Compressor,96.9,8.38,7625,99.5,6.53,5,2026-06-07,1
+MP-083,Multi-Spindle Drill #14 (Bay 2),Industrial Drill,65.8,4.02,5247,69.6,5.49,3,2026-11-09,1
+MP-084,Belt Feeder Motor #14 (Bay 2),Conveyor Motor,60.6,2.25,4608,72.1,2.82,1,2026-12-02,0
+MP-085,Vertical CNC Mill #15 (Bay 3),CNC Mill,76.0,5.38,5926,85.0,8.44,4,2026-08-03,1
+MP-086,Heavy-Duty Lathe #15 (Bay 3),Lathe,54.8,1.82,2181,63.2,7.12,0,2026-11-15,0
+MP-087,Deep-Draw Press #15 (Bay 3),Hydraulic Press,80.8,5.05,6229,75.8,173.03,2,2026-11-26,1
+MP-088,Booster Compressor #15 (Bay 3),Air Compressor,85.5,5.64,6419,83.4,10.44,1,2026-12-03,1
+MP-089,CNC Column Drill #15 (Bay 3),Industrial Drill,49.1,1.82,1437,55.6,5.07,0,2026-11-25,0
+MP-090,Heavy Roller Drive #15 (Bay 3),Conveyor Motor,55.2,3.7,6087,70.1,3.0,1,2026-10-01,0
+MP-091,High-Speed CNC Mill #16 (Bay 4),CNC Mill,53.6,3.05,1079,56.7,5.92,0,2026-10-20,0
+MP-092,Engine Lathe #16 (Bay 4),Lathe,75.0,5.53,4105,81.0,6.66,3,2026-07-27,1
+MP-093,Stamping Press #16 (Bay 4),Hydraulic Press,77.3,4.25,5698,78.0,199.69,4,2026-08-27,0
+MP-094,Scroll Compressor #16 (Bay 4),Air Compressor,64.9,3.39,1893,83.2,7.91,0,2026-08-12,0
+MP-095,Boring Drill Unit #16 (Bay 4),Industrial Drill,47.5,1.57,516,49.5,4.22,0,2026-11-05,0
+MP-096,Sorting Line Motor #16 (Bay 4),Conveyor Motor,57.9,4.44,4321,67.5,3.53,2,2026-09-09,0
+MP-097,Precision CNC Mill #17 (Bay 5),CNC Mill,65.3,3.73,4949,68.2,7.31,3,2026-10-04,1
+MP-098,Turret Lathe #17 (Bay 5),Lathe,57.6,4.2,4400,72.9,5.38,2,2026-10-06,0
+MP-099,200T Hydraulic Press #17 (Bay 5),Hydraulic Press,62.0,2.66,2647,72.0,169.11,0,2026-09-09,0
+MP-100,Rotary Screw Compressor #17 (Bay 5),Air Compressor,80.2,4.53,5916,83.1,10.67,1,2026-08-07,1
+MP-101,Radial Drill Press #17 (Bay 5),Industrial Drill,62.7,4.55,4512,71.5,6.37,4,2026-08-22,1
+MP-102,Assembly Conveyor Drive #17 (Bay 5),Conveyor Motor,70.0,4.69,8112,88.3,1.44,5,2026-07-27,1
+MP-103,5-Axis CNC Mill #18 (Bay 6),CNC Mill,69.8,3.55,2922,61.3,7.7,1,2026-08-16,0
+MP-104,CNC Turning Lathe #18 (Bay 6),Lathe,54.0,3.07,1738,65.5,6.3,1,2026-11-09,0
+MP-105,Servo Hydraulic Press #18 (Bay 6),Hydraulic Press,84.0,7.68,4360,82.1,224.94,5,2026-07-27,1
+MP-106,Twin-Stage Compressor #18 (Bay 6),Air Compressor,71.2,3.31,2319,61.2,8.7,1,2026-12-08,0
+MP-107,Multi-Spindle Drill #18 (Bay 6),Industrial Drill,49.7,2.89,1458,48.2,4.83,0,2026-10-11,0
+MP-108,Belt Feeder Motor #18 (Bay 6),Conveyor Motor,71.2,3.96,3112,74.2,2.47,5,2026-09-18,1
+MP-109,Vertical CNC Mill #19 (Bay 1),CNC Mill,72.0,6.64,5425,87.6,7.67,2,2026-09-16,1
+MP-110,Heavy-Duty Lathe #19 (Bay 1),Lathe,55.3,2.85,2407,64.1,6.09,1,2026-11-12,0
+MP-111,Deep-Draw Press #19 (Bay 1),Hydraulic Press,97.1,8.49,7433,95.9,235.63,6,2026-06-14,1
+MP-112,Booster Compressor #19 (Bay 1),Air Compressor,66.2,2.74,1046,66.2,8.78,1,2026-12-08,0
+MP-113,CNC Column Drill #19 (Bay 1),Industrial Drill,78.0,4.6,1891,72.7,6.39,3,2026-07-05,1
+MP-114,Heavy Roller Drive #19 (Bay 1),Conveyor Motor,59.0,2.47,2937,76.9,3.07,3,2026-11-11,1
+MP-115,High-Speed CNC Mill #20 (Bay 2),CNC Mill,66.0,4.58,2378,68.8,6.22,2,2026-09-09,1
+MP-116,Engine Lathe #20 (Bay 2),Lathe,74.3,5.54,6897,93.0,8.37,4,2026-07-05,1
+MP-117,Stamping Press #20 (Bay 2),Hydraulic Press,64.9,2.41,1765,64.0,177.7,1,2026-10-27,0
+MP-118,Scroll Compressor #20 (Bay 2),Air Compressor,69.0,2.03,2938,73.1,10.52,1,2026-12-08,0
+MP-119,Boring Drill Unit #20 (Bay 2),Industrial Drill,59.2,3.48,1994,55.7,5.15,2,2026-11-16,0
+MP-120,Sorting Line Motor #20 (Bay 2),Conveyor Motor,48.8,1.13,1636,57.1,1.78,0,2026-11-07,0
+MP-121,Precision CNC Mill #21 (Bay 3),CNC Mill,56.6,3.78,3237,59.4,5.79,0,2026-10-25,0
+MP-122,Turret Lathe #21 (Bay 3),Lathe,48.9,3.37,3932,60.8,6.03,2,2026-09-29,0
+MP-123,200T Hydraulic Press #21 (Bay 3),Hydraulic Press,69.4,2.69,934,71.1,156.06,1,2026-10-17,0
+MP-124,Rotary Screw Compressor #21 (Bay 3),Air Compressor,69.8,3.81,3672,73.9,8.3,1,2026-10-30,0
+MP-125,Radial Drill Press #21 (Bay 3),Industrial Drill,49.3,1.41,1513,53.2,4.02,0,2026-12-08,0
+MP-126,Assembly Conveyor Drive #21 (Bay 3),Conveyor Motor,70.0,5.83,6560,81.3,1.91,2,2026-09-26,1
+MP-127,5-Axis CNC Mill #22 (Bay 4),CNC Mill,68.0,5.94,4193,72.0,7.54,2,2026-07-18,1
+MP-128,CNC Turning Lathe #22 (Bay 4),Lathe,56.2,3.3,3998,38.7,6.42,0,2026-09-23,0
+MP-129,Servo Hydraulic Press #22 (Bay 4),Hydraulic Press,93.0,7.89,7433,92.5,217.18,4,2026-06-05,1
+MP-130,Twin-Stage Compressor #22 (Bay 4),Air Compressor,96.2,6.37,7714,96.4,6.21,4,2026-08-07,1
+MP-131,Multi-Spindle Drill #22 (Bay 4),Industrial Drill,55.8,3.0,2537,67.4,4.7,0,2026-08-18,0
+MP-132,Belt Feeder Motor #22 (Bay 4),Conveyor Motor,51.2,4.31,5471,69.5,2.42,1,2026-10-20,1
+MP-133,Vertical CNC Mill #23 (Bay 5),CNC Mill,52.4,3.22,2183,49.7,6.59,0,2026-12-08,0
+MP-134,Heavy-Duty Lathe #23 (Bay 5),Lathe,53.7,2.79,2076,63.1,5.5,0,2026-10-17,0
+MP-135,Deep-Draw Press #23 (Bay 5),Hydraulic Press,55.1,1.97,934,56.3,135.38,0,2026-12-08,0
+MP-136,Booster Compressor #23 (Bay 5),Air Compressor,71.9,3.51,2668,77.1,9.53,1,2026-11-11,0
+MP-137,CNC Column Drill #23 (Bay 5),Industrial Drill,64.9,4.28,3213,65.0,4.15,3,2026-08-30,1
+MP-138,Heavy Roller Drive #23 (Bay 5),Conveyor Motor,55.1,4.38,2381,69.8,2.94,3,2026-12-08,0
+MP-139,High-Speed CNC Mill #24 (Bay 6),CNC Mill,58.3,1.79,2783,60.4,5.46,0,2026-11-10,0
+MP-140,Engine Lathe #24 (Bay 6),Lathe,52.3,3.89,1665,62.8,5.33,2,2026-10-03,1
+MP-141,Stamping Press #24 (Bay 6),Hydraulic Press,66.3,6.48,1252,70.7,172.44,2,2026-12-02,0
+MP-142,Scroll Compressor #24 (Bay 6),Air Compressor,67.8,3.4,1046,74.8,9.24,1,2026-12-08,0
+MP-143,Boring Drill Unit #24 (Bay 6),Industrial Drill,57.0,2.95,2783,56.1,5.73,1,2026-09-25,0
+MP-144,Sorting Line Motor #24 (Bay 6),Conveyor Motor,75.7,5.39,8722,89.4,4.13,4,2026-07-06,1
+MP-145,Precision CNC Mill #25 (Bay 1),CNC Mill,63.0,3.59,6738,73.9,6.88,2,2026-09-24,1
+MP-146,Turret Lathe #25 (Bay 1),Lathe,52.2,3.63,3575,73.9,5.4,1,2026-10-21,0
+MP-147,200T Hydraulic Press #25 (Bay 1),Hydraulic Press,67.5,4.73,1819,62.8,169.62,0,2026-12-08,0
+MP-148,Rotary Screw Compressor #25 (Bay 1),Air Compressor,72.1,5.29,2694,70.9,10.0,0,2026-12-08,0
+MP-149,Radial Drill Press #25 (Bay 1),Industrial Drill,46.2,1.44,1561,61.3,4.03,0,2026-12-08,0
+MP-150,Assembly Conveyor Drive #25 (Bay 1),Conveyor Motor,48.1,2.31,4013,47.3,2.24,1,2026-12-08,0
+MP-151,5-Axis CNC Mill #26 (Bay 2),CNC Mill,65.5,3.49,4382,64.6,6.22,1,2026-10-03,0
+MP-152,CNC Turning Lathe #26 (Bay 2),Lathe,77.4,7.13,7133,79.6,8.16,4,2026-09-09,1
+MP-153,Servo Hydraulic Press #26 (Bay 2),Hydraulic Press,85.3,6.4,2367,99.5,196.73,3,2026-06-01,1
+MP-154,Twin-Stage Compressor #26 (Bay 2),Air Compressor,81.2,4.73,1046,68.8,10.81,1,2026-10-16,0
+MP-155,Multi-Spindle Drill #26 (Bay 2),Industrial Drill,45.5,2.09,516,53.9,4.71,0,2026-11-07,0
+MP-156,Belt Feeder Motor #26 (Bay 2),Conveyor Motor,78.2,6.8,7846,90.3,4.26,5,2026-07-13,1
+MP-157,Vertical CNC Mill #27 (Bay 3),CNC Mill,68.6,3.52,2382,65.6,6.31,2,2026-12-08,0
+MP-158,Heavy-Duty Lathe #27 (Bay 3),Lathe,54.1,1.77,2817,49.4,6.38,1,2026-12-08,0
+MP-159,Deep-Draw Press #27 (Bay 3),Hydraulic Press,64.1,3.4,4151,69.0,187.92,1,2026-11-12,0
+MP-160,Booster Compressor #27 (Bay 3),Air Compressor,63.4,3.45,3869,75.0,9.35,1,2026-11-20,0
+MP-161,CNC Column Drill #27 (Bay 3),Industrial Drill,64.8,5.21,5133,86.4,6.57,3,2026-07-01,1
+MP-162,Heavy Roller Drive #27 (Bay 3),Conveyor Motor,63.8,3.29,4447,65.0,2.43,1,2026-11-16,0
+MP-163,High-Speed CNC Mill #28 (Bay 4),CNC Mill,73.2,4.5,3253,83.6,6.61,1,2026-11-02,1
+MP-164,Engine Lathe #28 (Bay 4),Lathe,49.9,2.63,1795,59.6,6.04,2,2026-12-08,0
+MP-165,Stamping Press #28 (Bay 4),Hydraulic Press,61.4,5.07,934,65.8,156.64,1,2026-11-18,0
+MP-166,Scroll Compressor #28 (Bay 4),Air Compressor,56.1,1.77,1787,74.1,8.12,1,2026-12-07,0
+MP-167,Boring Drill Unit #28 (Bay 4),Industrial Drill,54.9,2.64,2460,51.7,4.63,2,2026-11-01,0
+MP-168,Sorting Line Motor #28 (Bay 4),Conveyor Motor,65.5,2.73,8484,67.0,2.82,1,2026-11-06,0
+MP-169,Precision CNC Mill #29 (Bay 5),CNC Mill,50.0,3.04,921,45.9,7.44,0,2026-11-01,0
+MP-170,Turret Lathe #29 (Bay 5),Lathe,51.6,2.44,3439,44.0,4.34,1,2026-11-28,0
+MP-171,200T Hydraulic Press #29 (Bay 5),Hydraulic Press,82.6,7.25,6111,81.2,191.82,2,2026-08-24,1
+MP-172,Rotary Screw Compressor #29 (Bay 5),Air Compressor,92.6,6.02,7976,87.4,7.89,2,2026-08-11,1
+MP-173,Radial Drill Press #29 (Bay 5),Industrial Drill,45.0,2.1,3015,66.6,4.87,0,2026-12-08,0
+MP-174,Assembly Conveyor Drive #29 (Bay 5),Conveyor Motor,48.8,3.59,1345,54.2,3.17,1,2026-11-17,0
+MP-175,5-Axis CNC Mill #30 (Bay 6),CNC Mill,72.6,2.85,4076,68.2,5.43,1,2026-10-02,0
+MP-176,CNC Turning Lathe #30 (Bay 6),Lathe,58.3,3.05,2849,70.4,4.94,0,2026-10-19,0
+MP-177,Servo Hydraulic Press #30 (Bay 6),Hydraulic Press,60.8,4.48,2507,64.3,154.53,1,2026-11-15,0
+MP-178,Twin-Stage Compressor #30 (Bay 6),Air Compressor,85.1,4.54,4778,73.0,8.77,2,2026-09-26,1
+MP-179,Multi-Spindle Drill #30 (Bay 6),Industrial Drill,64.0,5.25,5242,69.3,6.46,5,2026-07-09,1
+MP-180,Belt Feeder Motor #30 (Bay 6),Conveyor Motor,56.6,4.57,2936,74.1,2.48,2,2026-09-23,0
+MP-181,Vertical CNC Mill #31 (Bay 1),CNC Mill,62.7,3.18,2933,72.4,5.58,1,2026-09-09,0
+MP-182,Heavy-Duty Lathe #31 (Bay 1),Lathe,56.7,4.91,2946,56.1,5.76,2,2026-09-29,0
+MP-183,Deep-Draw Press #31 (Bay 1),Hydraulic Press,66.9,5.71,934,85.0,208.22,2,2026-09-11,0
+MP-184,Booster Compressor #31 (Bay 1),Air Compressor,77.8,3.77,5515,75.1,8.89,1,2026-12-08,0
+MP-185,CNC Column Drill #31 (Bay 1),Industrial Drill,66.1,4.5,5077,72.2,3.42,4,2026-10-13,1
+MP-186,Heavy Roller Drive #31 (Bay 1),Conveyor Motor,46.4,2.31,1156,57.5,3.59,0,2026-12-08,0
+MP-187,High-Speed CNC Mill #32 (Bay 2),CNC Mill,58.9,3.76,4970,62.9,7.06,0,2026-09-24,0
+MP-188,Engine Lathe #32 (Bay 2),Lathe,50.1,2.71,885,59.9,5.23,0,2026-12-07,0
+MP-189,Stamping Press #32 (Bay 2),Hydraulic Press,77.0,5.56,4628,81.8,187.5,1,2026-10-28,0
+MP-190,Scroll Compressor #32 (Bay 2),Air Compressor,82.1,7.54,7581,88.8,11.95,3,2026-08-27,1
+MP-191,Boring Drill Unit #32 (Bay 2),Industrial Drill,52.0,1.86,516,59.5,4.72,0,2026-12-08,0
+MP-192,Sorting Line Motor #32 (Bay 2),Conveyor Motor,61.2,5.43,2939,81.1,2.88,2,2026-09-15,1
+MP-193,Precision CNC Mill #33 (Bay 3),CNC Mill,79.3,5.34,4429,74.4,8.24,2,2026-08-11,1
+MP-194,Turret Lathe #33 (Bay 3),Lathe,63.2,3.5,6767,57.6,5.41,2,2026-11-15,0
+MP-195,200T Hydraulic Press #33 (Bay 3),Hydraulic Press,90.3,7.33,5032,82.3,223.84,3,2026-09-05,1
+MP-196,Rotary Screw Compressor #33 (Bay 3),Air Compressor,69.2,3.09,3340,57.5,10.77,0,2026-12-05,0
+MP-197,Radial Drill Press #33 (Bay 3),Industrial Drill,46.3,2.84,3822,52.2,4.81,2,2026-12-08,0
+MP-198,Assembly Conveyor Drive #33 (Bay 3),Conveyor Motor,70.9,6.05,6144,70.2,1.47,4,2026-08-28,1
+MP-199,5-Axis CNC Mill #34 (Bay 4),CNC Mill,63.8,3.91,3939,71.0,6.83,2,2026-08-07,1
+MP-200,CNC Turning Lathe #34 (Bay 4),Lathe,54.6,3.82,758,48.8,5.39,0,2026-12-08,0
+MP-201,Servo Hydraulic Press #34 (Bay 4),Hydraulic Press,88.6,8.87,6817,95.9,118.1,5,2026-07-18,1
+MP-202,Twin-Stage Compressor #34 (Bay 4),Air Compressor,70.2,4.01,1046,67.3,7.68,0,2026-11-02,0
+MP-203,Multi-Spindle Drill #34 (Bay 4),Industrial Drill,52.3,2.34,516,59.6,3.55,1,2026-12-08,0
+MP-204,Belt Feeder Motor #34 (Bay 4),Conveyor Motor,48.3,1.21,1156,57.0,3.76,0,2026-12-08,0
+MP-205,Vertical CNC Mill #35 (Bay 5),CNC Mill,64.8,3.02,773,68.0,6.5,1,2026-09-04,0
+MP-206,Heavy-Duty Lathe #35 (Bay 5),Lathe,58.0,3.84,3768,69.7,5.81,1,2026-09-20,0
+MP-207,Deep-Draw Press #35 (Bay 5),Hydraulic Press,78.9,6.13,4136,81.5,156.81,3,2026-10-06,1
+MP-208,Booster Compressor #35 (Bay 5),Air Compressor,74.8,1.35,3105,67.5,8.04,0,2026-09-24,0
+MP-209,CNC Column Drill #35 (Bay 5),Industrial Drill,64.9,3.92,4019,76.9,5.64,3,2026-09-05,1
+MP-210,Heavy Roller Drive #35 (Bay 5),Conveyor Motor,64.7,5.32,6562,88.3,3.63,3,2026-08-09,1
+MP-211,High-Speed CNC Mill #36 (Bay 6),CNC Mill,60.6,3.51,2985,61.2,6.39,2,2026-10-17,0
+MP-212,Engine Lathe #36 (Bay 6),Lathe,61.6,4.96,3589,74.3,6.65,2,2026-08-25,1
+MP-213,Stamping Press #36 (Bay 6),Hydraulic Press,82.5,6.41,5572,84.2,210.97,5,2026-08-10,1
+MP-214,Scroll Compressor #36 (Bay 6),Air Compressor,65.0,4.14,4479,71.0,9.5,1,2026-11-03,0
+MP-215,Boring Drill Unit #36 (Bay 6),Industrial Drill,58.5,1.43,896,54.8,4.89,2,2026-10-06,0
+MP-216,Sorting Line Motor #36 (Bay 6),Conveyor Motor,57.0,3.01,6436,72.6,2.87,1,2026-12-08,0
+MP-217,Precision CNC Mill #37 (Bay 1),CNC Mill,55.1,1.68,1033,64.3,6.19,0,2026-10-21,0
+MP-218,Turret Lathe #37 (Bay 1),Lathe,45.8,1.7,2584,43.3,4.56,0,2026-12-08,0
+MP-219,200T Hydraulic Press #37 (Bay 1),Hydraulic Press,84.2,5.83,2360,84.2,153.39,2,2026-12-08,0
+MP-220,Rotary Screw Compressor #37 (Bay 1),Air Compressor,91.3,5.38,8127,81.8,12.14,3,2026-08-03,1
+MP-221,Radial Drill Press #37 (Bay 1),Industrial Drill,48.2,1.18,916,42.6,3.74,0,2026-12-08,0
+MP-222,Assembly Conveyor Drive #37 (Bay 1),Conveyor Motor,55.9,3.98,4515,59.2,2.57,0,2026-09-26,0
+MP-223,5-Axis CNC Mill #38 (Bay 2),CNC Mill,78.1,5.7,4884,72.0,5.26,1,2026-07-14,1
+MP-224,CNC Turning Lathe #38 (Bay 2),Lathe,54.1,3.43,3706,65.3,5.22,1,2026-08-29,1
+MP-225,Servo Hydraulic Press #38 (Bay 2),Hydraulic Press,91.3,7.37,4960,85.1,216.8,4,2026-09-01,1
+MP-226,Twin-Stage Compressor #38 (Bay 2),Air Compressor,69.6,3.06,3190,70.8,8.93,2,2026-11-19,0
+MP-227,Multi-Spindle Drill #38 (Bay 2),Industrial Drill,75.1,4.97,5370,75.7,6.7,3,2026-06-18,1
+MP-228,Belt Feeder Motor #38 (Bay 2),Conveyor Motor,72.8,3.76,6198,86.3,3.78,5,2026-08-30,1
+MP-229,Vertical CNC Mill #39 (Bay 3),CNC Mill,58.4,3.96,2630,55.9,6.44,0,2026-09-24,0
+MP-230,Heavy-Duty Lathe #39 (Bay 3),Lathe,55.1,3.1,4298,64.9,4.73,1,2026-10-18,0
+MP-231,Deep-Draw Press #39 (Bay 3),Hydraulic Press,60.0,3.16,4785,74.0,191.6,0,2026-12-08,0
+MP-232,Booster Compressor #39 (Bay 3),Air Compressor,88.7,6.16,2332,87.6,11.08,4,2026-08-16,1
+MP-233,CNC Column Drill #39 (Bay 3),Industrial Drill,71.2,5.21,6142,82.9,3.02,3,2026-06-24,1
+MP-234,Heavy Roller Drive #39 (Bay 3),Conveyor Motor,56.8,2.75,4704,63.9,3.15,2,2026-10-17,0
+MP-235,High-Speed CNC Mill #40 (Bay 4),CNC Mill,80.3,6.16,5347,79.5,8.72,6,2026-06-30,1
+MP-236,Engine Lathe #40 (Bay 4),Lathe,56.4,4.2,4746,69.8,6.45,2,2026-09-12,0
+MP-237,Stamping Press #40 (Bay 4),Hydraulic Press,76.7,7.03,4044,82.1,199.95,3,2026-07-23,1
+MP-238,Scroll Compressor #40 (Bay 4),Air Compressor,71.8,4.06,2422,73.4,9.12,0,2026-11-09,0
+MP-239,Boring Drill Unit #40 (Bay 4),Industrial Drill,62.2,4.26,5412,70.9,6.28,3,2026-08-08,1
+MP-240,Sorting Line Motor #40 (Bay 4),Conveyor Motor,57.5,1.92,1645,78.0,2.71,1,2026-09-30,0
+MP-241,Precision CNC Mill #41 (Bay 5),CNC Mill,59.0,3.96,773,60.9,5.8,0,2026-08-29,0
+MP-242,Turret Lathe #41 (Bay 5),Lathe,67.0,2.78,5496,90.5,5.64,1,2026-11-01,0
+MP-243,200T Hydraulic Press #41 (Bay 5),Hydraulic Press,69.1,2.92,4687,70.8,169.8,1,2026-11-23,0
+MP-244,Rotary Screw Compressor #41 (Bay 5),Air Compressor,90.4,7.56,7172,95.2,6.48,4,2026-07-01,1
+MP-245,Radial Drill Press #41 (Bay 5),Industrial Drill,65.2,3.99,4650,80.4,5.89,1,2026-07-06,1
+MP-246,Assembly Conveyor Drive #41 (Bay 5),Conveyor Motor,74.3,6.36,8621,89.6,4.14,1,2026-08-07,1
+MP-247,5-Axis CNC Mill #42 (Bay 6),CNC Mill,73.6,4.71,4505,75.4,5.09,2,2026-09-06,0
+MP-248,CNC Turning Lathe #42 (Bay 6),Lathe,62.5,3.63,3927,54.6,5.65,3,2026-09-20,0
+MP-249,Servo Hydraulic Press #42 (Bay 6),Hydraulic Press,76.8,6.16,5066,82.8,194.93,1,2026-10-10,1
+MP-250,Twin-Stage Compressor #42 (Bay 6),Air Compressor,68.3,2.54,1046,65.0,6.28,0,2026-12-08,0
+MP-251,Multi-Spindle Drill #42 (Bay 6),Industrial Drill,70.1,5.3,4454,94.1,3.25,6,2026-06-21,1
+MP-252,Belt Feeder Motor #42 (Bay 6),Conveyor Motor,65.0,4.4,8722,70.1,3.17,3,2026-08-09,1
+MP-253,Vertical CNC Mill #43 (Bay 1),CNC Mill,58.3,3.32,1497,57.0,6.51,1,2026-10-23,0
+MP-254,Heavy-Duty Lathe #43 (Bay 1),Lathe,51.1,2.69,2910,52.0,5.78,1,2026-11-24,0
+MP-255,Deep-Draw Press #43 (Bay 1),Hydraulic Press,56.9,3.59,3474,73.1,193.65,0,2026-12-08,0
+MP-256,Booster Compressor #43 (Bay 1),Air Compressor,73.4,3.3,1046,67.4,8.06,0,2026-12-08,0
+MP-257,CNC Column Drill #43 (Bay 1),Industrial Drill,61.2,4.96,6142,65.1,6.5,5,2026-08-02,1
+MP-258,Heavy Roller Drive #43 (Bay 1),Conveyor Motor,73.4,6.4,8722,91.5,4.1,4,2026-06-13,1
+MP-259,High-Speed CNC Mill #44 (Bay 2),CNC Mill,60.1,3.15,4709,69.7,7.9,2,2026-10-29,0
+MP-260,Engine Lathe #44 (Bay 2),Lathe,61.3,2.64,4455,57.8,5.98,3,2026-10-11,0
+MP-261,Stamping Press #44 (Bay 2),Hydraulic Press,71.8,5.91,2035,72.6,198.12,2,2026-09-07,1
+MP-262,Scroll Compressor #44 (Bay 2),Air Compressor,92.7,5.71,8127,81.3,11.15,2,2026-07-10,1
+MP-263,Boring Drill Unit #44 (Bay 2),Industrial Drill,51.2,2.32,516,57.3,4.42,1,2026-11-16,0
+MP-264,Sorting Line Motor #44 (Bay 2),Conveyor Motor,53.2,1.16,1335,61.7,1.79,0,2026-12-08,0
+MP-265,Precision CNC Mill #45 (Bay 3),CNC Mill,87.3,7.08,3945,98.3,3.17,5,2026-06-29,1
+MP-266,Turret Lathe #45 (Bay 3),Lathe,58.0,3.09,4042,54.8,6.27,0,2026-11-13,0
+MP-267,200T Hydraulic Press #45 (Bay 3),Hydraulic Press,77.0,6.56,6256,84.9,214.26,1,2026-09-18,1
+MP-268,Rotary Screw Compressor #45 (Bay 3),Air Compressor,73.3,3.89,4906,81.8,8.89,1,2026-10-13,0
+MP-269,Radial Drill Press #45 (Bay 3),Industrial Drill,57.7,4.22,4208,66.7,5.87,1,2026-08-18,1
+MP-270,Assembly Conveyor Drive #45 (Bay 3),Conveyor Motor,68.0,5.24,8722,86.0,1.74,3,2026-07-12,1
+MP-271,5-Axis CNC Mill #46 (Bay 4),CNC Mill,81.5,6.71,3936,93.0,7.79,3,2026-08-24,1
+MP-272,CNC Turning Lathe #46 (Bay 4),Lathe,68.2,5.58,6611,90.6,7.49,5,2026-07-30,1
+MP-273,Servo Hydraulic Press #46 (Bay 4),Hydraulic Press,80.9,7.78,7433,99.2,97.02,4,2026-07-10,1
+MP-274,Twin-Stage Compressor #46 (Bay 4),Air Compressor,70.7,4.02,3754,68.3,10.07,0,2026-10-31,0
+MP-275,Multi-Spindle Drill #46 (Bay 4),Industrial Drill,48.2,2.54,3636,73.4,5.33,1,2026-10-19,0
+MP-276,Belt Feeder Motor #46 (Bay 4),Conveyor Motor,45.7,2.61,1670,66.5,3.09,0,2026-12-08,0
+MP-277,Vertical CNC Mill #47 (Bay 5),CNC Mill,64.8,5.07,3547,75.7,7.6,1,2026-11-09,1
+MP-278,Heavy-Duty Lathe #47 (Bay 5),Lathe,75.7,5.61,6520,81.5,7.56,3,2026-08-17,1
+MP-279,Deep-Draw Press #47 (Bay 5),Hydraulic Press,78.3,5.9,4048,75.0,190.45,3,2026-09-27,1
+MP-280,Booster Compressor #47 (Bay 5),Air Compressor,93.9,9.13,8127,96.0,13.56,4,2026-06-07,1
+MP-281,CNC Column Drill #47 (Bay 5),Industrial Drill,62.9,4.49,3788,67.3,5.51,4,2026-06-04,1
+MP-282,Heavy Roller Drive #47 (Bay 5),Conveyor Motor,58.2,3.23,6151,66.8,3.33,3,2026-10-24,0
+MP-283,High-Speed CNC Mill #48 (Bay 6),CNC Mill,66.1,4.13,4355,74.3,7.0,2,2026-09-08,1
+MP-284,Engine Lathe #48 (Bay 6),Lathe,57.8,3.65,3320,58.8,5.68,3,2026-11-10,0
+MP-285,Stamping Press #48 (Bay 6),Hydraulic Press,91.0,7.86,7433,99.5,246.93,5,2026-06-14,1
+MP-286,Scroll Compressor #48 (Bay 6),Air Compressor,64.0,2.69,1803,64.0,11.57,0,2026-12-08,0
+MP-287,Boring Drill Unit #48 (Bay 6),Industrial Drill,55.9,4.06,3623,54.4,3.8,1,2026-12-04,1
+MP-288,Sorting Line Motor #48 (Bay 6),Conveyor Motor,59.7,2.61,8000,71.2,2.81,2,2026-09-29,0
+MP-289,Precision CNC Mill #49 (Bay 1),CNC Mill,83.7,7.16,6738,88.4,8.9,2,2026-05-18,1
+MP-290,Turret Lathe #49 (Bay 1),Lathe,50.2,2.39,634,49.0,4.36,0,2026-10-27,0
+MP-291,200T Hydraulic Press #49 (Bay 1),Hydraulic Press,73.8,4.81,1045,71.1,185.5,2,2026-12-08,1
+MP-292,Rotary Screw Compressor #49 (Bay 1),Air Compressor,83.4,3.59,4773,80.6,9.86,4,2026-09-08,0
+MP-293,Radial Drill Press #49 (Bay 1),Industrial Drill,42.6,2.35,2546,38.2,4.48,1,2026-12-08,0
+MP-294,Assembly Conveyor Drive #49 (Bay 1),Conveyor Motor,52.4,2.2,2419,53.9,1.99,1,2026-11-18,0
+MP-295,5-Axis CNC Mill #50 (Bay 2),CNC Mill,53.4,2.59,3979,53.4,6.26,2,2026-11-09,0
+MP-296,CNC Turning Lathe #50 (Bay 2),Lathe,65.9,5.23,5329,84.7,4.27,2,2026-06-30,1
+MP-297,Servo Hydraulic Press #50 (Bay 2),Hydraulic Press,78.2,7.54,7433,88.3,218.13,3,2026-09-12,1
+MP-298,Twin-Stage Compressor #50 (Bay 2),Air Compressor,88.8,6.31,6813,83.6,11.04,2,2026-11-06,1
+MP-299,Multi-Spindle Drill #50 (Bay 2),Industrial Drill,64.7,4.58,1365,58.5,5.25,4,2026-07-20,1
+MP-300,Belt Feeder Motor #50 (Bay 2),Conveyor Motor,76.3,7.37,8329,87.3,4.77,6,2026-05-14,1

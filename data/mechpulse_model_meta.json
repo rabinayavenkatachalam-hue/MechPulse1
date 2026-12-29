@@ -1,0 +1,450 @@
+{
+  "model_algorithm": "Random Forest Classifier",
+  "trained_at": "2026-12-29T07:10:58.412727Z",
+  "dataset_path": "data/mechpulse_machine_dataset.csv",
+  "model_path": "data/mechpulse_rf_model.pkl",
+  "total_records": 300,
+  "train_records": 240,
+  "test_records": 60,
+  "hyperparameters": {
+    "n_estimators": 60,
+    "max_depth": 7,
+    "test_size": 0.2,
+    "random_state": 42,
+    "criterion": "gini",
+    "max_features": "sqrt"
+  },
+  "selected_features": [
+    "Machine_Type",
+    "Temperature",
+    "Vibration",
+    "Operating_Hours",
+    "Load_Percentage",
+    "Pressure",
+    "Maintenance_History"
+  ],
+  "excluded_features": [
+    "Machine_ID",
+    "Machine_Name",
+    "Last_Maintenance_Date",
+    "Failure_Status"
+  ],
+  "accuracy": 0.85,
+  "precision": 0.8077,
+  "recall": 0.84,
+  "f1_score": 0.8235,
+  "roc_auc": 0.9503,
+  "oob_accuracy": 0.8625,
+  "confusion_matrix": {
+    "tn": 30,
+    "fp": 5,
+    "fn": 4,
+    "tp": 21
+  },
+  "roc_curve": [
+    {
+      "fpr": 0.0,
+      "tpr": 0.2
+    },
+    {
+      "fpr": 0.0,
+      "tpr": 0.24
+    },
+    {
+      "fpr": 0.0,
+      "tpr": 0.32
+    },
+    {
+      "fpr": 0.0,
+      "tpr": 0.44
+    },
+    {
+      "fpr": 0.0286,
+      "tpr": 0.56
+    },
+    {
+      "fpr": 0.0286,
+      "tpr": 0.6
+    },
+    {
+      "fpr": 0.0571,
+      "tpr": 0.68
+    },
+    {
+      "fpr": 0.0857,
+      "tpr": 0.76
+    },
+    {
+      "fpr": 0.0857,
+      "tpr": 0.8
+    },
+    {
+      "fpr": 0.1143,
+      "tpr": 0.84
+    },
+    {
+      "fpr": 0.1429,
+      "tpr": 0.88
+    },
+    {
+      "fpr": 0.2,
+      "tpr": 0.92
+    },
+    {
+      "fpr": 0.2571,
+      "tpr": 0.96
+    },
+    {
+      "fpr": 0.2857,
+      "tpr": 1.0
+    },
+    {
+      "fpr": 0.3429,
+      "tpr": 1.0
+    },
+    {
+      "fpr": 0.4,
+      "tpr": 1.0
+    },
+    {
+      "fpr": 0.4571,
+      "tpr": 1.0
+    },
+    {
+      "fpr": 0.5143,
+      "tpr": 1.0
+    },
+    {
+      "fpr": 0.6,
+      "tpr": 1.0
+    },
+    {
+      "fpr": 0.6571,
+      "tpr": 1.0
+    },
+    {
+      "fpr": 0.8,
+      "tpr": 1.0
+    },
+    {
+      "fpr": 1.0,
+      "tpr": 1.0
+    }
+  ],
+  "feature_importances": [
+    {
+      "feature": "Vibration",
+      "label": "Vibration",
+      "importance": 0.3384,
+      "importance_pct": 33.8
+    },
+    {
+      "feature": "Maintenance_History",
+      "label": "Maintenance History",
+      "importance": 0.1951,
+      "importance_pct": 19.5
+    },
+    {
+      "feature": "Load_Percentage",
+      "label": "Load Percentage",
+      "importance": 0.1472,
+      "importance_pct": 14.7
+    },
+    {
+      "feature": "Operating_Hours",
+      "label": "Operating Hours",
+      "importance": 0.1389,
+      "importance_pct": 13.9
+    },
+    {
+      "feature": "Temperature",
+      "label": "Temperature",
+      "importance": 0.0937,
+      "importance_pct": 9.4
+    },
+    {
+      "feature": "Pressure",
+      "label": "Pressure",
+      "importance": 0.0542,
+      "importance_pct": 5.4
+    },
+    {
+      "feature": "Machine_Type_Code",
+      "label": "Machine Type",
+      "importance": 0.0324,
+      "importance_pct": 3.2
+    }
+  ],
+  "risk_thresholds": {
+    "low": 0.35,
+    "high": 0.65
+  },
+  "type_stats": {
+    "CNC Mill": {
+      "Temperature": {
+        "healthy_mean": 60.488,
+        "std": 9.4,
+        "min": 49.2,
+        "max": 87.3
+      },
+      "Vibration": {
+        "healthy_mean": 3.318,
+        "std": 1.443,
+        "min": 1.79,
+        "max": 8.07
+      },
+      "Operating_Hours": {
+        "healthy_mean": 2705.56,
+        "std": 1680.898,
+        "min": 773.0,
+        "max": 6738.0
+      },
+      "Load_Percentage": {
+        "healthy_mean": 64.268,
+        "std": 12.07,
+        "min": 45.9,
+        "max": 98.3
+      },
+      "Pressure": {
+        "healthy_mean": 6.404,
+        "std": 1.166,
+        "min": 3.17,
+        "max": 9.61
+      },
+      "Maintenance_History": {
+        "healthy_mean": 1.04,
+        "std": 1.449,
+        "min": 0.0,
+        "max": 6.0
+      }
+    },
+    "Lathe": {
+      "Temperature": {
+        "healthy_mean": 55.527,
+        "std": 8.195,
+        "min": 45.8,
+        "max": 77.6
+      },
+      "Vibration": {
+        "healthy_mean": 3.043,
+        "std": 1.125,
+        "min": 1.56,
+        "max": 5.58
+      },
+      "Operating_Hours": {
+        "healthy_mean": 3376.233,
+        "std": 1727.203,
+        "min": 758.0,
+        "max": 7133.0
+      },
+      "Load_Percentage": {
+        "healthy_mean": 60.603,
+        "std": 14.099,
+        "min": 38.7,
+        "max": 99.5
+      },
+      "Pressure": {
+        "healthy_mean": 5.699,
+        "std": 0.925,
+        "min": 4.04,
+        "max": 8.37
+      },
+      "Maintenance_History": {
+        "healthy_mean": 1.0,
+        "std": 1.327,
+        "min": 0.0,
+        "max": 5.0
+      }
+    },
+    "Hydraulic Press": {
+      "Temperature": {
+        "healthy_mean": 66.952,
+        "std": 10.365,
+        "min": 55.1,
+        "max": 97.3
+      },
+      "Vibration": {
+        "healthy_mean": 3.98,
+        "std": 1.722,
+        "min": 1.97,
+        "max": 7.89
+      },
+      "Operating_Hours": {
+        "healthy_mean": 2677.333,
+        "std": 2192.473,
+        "min": 934.0,
+        "max": 7433.0
+      },
+      "Load_Percentage": {
+        "healthy_mean": 70.157,
+        "std": 11.088,
+        "min": 53.1,
+        "max": 99.5
+      },
+      "Pressure": {
+        "healthy_mean": 173.553,
+        "std": 31.217,
+        "min": 97.02,
+        "max": 246.93
+      },
+      "Maintenance_History": {
+        "healthy_mean": 1.095,
+        "std": 1.456,
+        "min": 0.0,
+        "max": 5.0
+      }
+    },
+    "Air Compressor": {
+      "Temperature": {
+        "healthy_mean": 70.359,
+        "std": 9.758,
+        "min": 63.4,
+        "max": 96.9
+      },
+      "Vibration": {
+        "healthy_mean": 3.531,
+        "std": 1.721,
+        "min": 1.35,
+        "max": 9.13
+      },
+      "Operating_Hours": {
+        "healthy_mean": 2912.704,
+        "std": 2231.254,
+        "min": 1046.0,
+        "max": 8127.0
+      },
+      "Load_Percentage": {
+        "healthy_mean": 71.148,
+        "std": 9.403,
+        "min": 57.5,
+        "max": 99.5
+      },
+      "Pressure": {
+        "healthy_mean": 9.108,
+        "std": 1.608,
+        "min": 6.28,
+        "max": 13.56
+      },
+      "Maintenance_History": {
+        "healthy_mean": 0.741,
+        "std": 1.349,
+        "min": 0.0,
+        "max": 5.0
+      }
+    },
+    "Industrial Drill": {
+      "Temperature": {
+        "healthy_mean": 50.5,
+        "std": 8.73,
+        "min": 42.6,
+        "max": 78.0
+      },
+      "Vibration": {
+        "healthy_mean": 2.328,
+        "std": 1.228,
+        "min": 1.18,
+        "max": 5.3
+      },
+      "Operating_Hours": {
+        "healthy_mean": 1855.789,
+        "std": 1752.887,
+        "min": 516.0,
+        "max": 6142.0
+      },
+      "Load_Percentage": {
+        "healthy_mean": 57.153,
+        "std": 11.331,
+        "min": 38.2,
+        "max": 94.1
+      },
+      "Pressure": {
+        "healthy_mean": 4.548,
+        "std": 1.032,
+        "min": 3.02,
+        "max": 6.7
+      },
+      "Maintenance_History": {
+        "healthy_mean": 0.684,
+        "std": 1.669,
+        "min": 0.0,
+        "max": 6.0
+      }
+    },
+    "Conveyor Motor": {
+      "Temperature": {
+        "healthy_mean": 53.865,
+        "std": 10.123,
+        "min": 44.7,
+        "max": 82.2
+      },
+      "Vibration": {
+        "healthy_mean": 2.884,
+        "std": 1.679,
+        "min": 1.13,
+        "max": 7.61
+      },
+      "Operating_Hours": {
+        "healthy_mean": 3723.05,
+        "std": 2512.814,
+        "min": 1156.0,
+        "max": 8722.0
+      },
+      "Load_Percentage": {
+        "healthy_mean": 62.175,
+        "std": 13.608,
+        "min": 47.3,
+        "max": 99.5
+      },
+      "Pressure": {
+        "healthy_mean": 2.709,
+        "std": 0.946,
+        "min": 0.96,
+        "max": 4.77
+      },
+      "Maintenance_History": {
+        "healthy_mean": 1.15,
+        "std": 1.73,
+        "min": 0.0,
+        "max": 6.0
+      }
+    }
+  },
+  "class_stats": {
+    "Temperature": {
+      "healthy_mean": 60.004,
+      "healthy_std": 8.898,
+      "failure_mean": 74.199,
+      "failure_std": 10.652
+    },
+    "Vibration": {
+      "healthy_mean": 3.205,
+      "healthy_std": 1.01,
+      "failure_mean": 5.506,
+      "failure_std": 1.372
+    },
+    "Operating_Hours": {
+      "healthy_mean": 2912.07,
+      "healthy_std": 1596.43,
+      "failure_mean": 5556.878,
+      "failure_std": 1877.492
+    },
+    "Load_Percentage": {
+      "healthy_mean": 64.426,
+      "healthy_std": 9.992,
+      "failure_mean": 80.794,
+      "failure_std": 10.609
+    },
+    "Pressure": {
+      "healthy_mean": 30.72,
+      "healthy_std": 60.012,
+      "failure_mean": 43.893,
+      "failure_std": 76.775
+    },
+    "Maintenance_History": {
+      "healthy_mean": 0.951,
+      "healthy_std": 0.922,
+      "failure_mean": 3.102,
+      "failure_std": 1.366
+    }
+  }
+}

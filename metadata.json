@@ -1,0 +1,6 @@
+{
+  "name": "MechPulse – Workshop Machine Failure Forecaster",
+  "description": "Predictive maintenance web application that generates a synthetic 300-record workshop machine dataset, trains a Random Forest classifier, and forecasts machine failures with alerts, scheduling, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
